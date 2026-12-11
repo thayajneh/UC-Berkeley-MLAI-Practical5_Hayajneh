@@ -24,4 +24,4 @@ This project explores factors affecting whether drivers accept coupons offered i
 Use Python, Jupyter, pandas, NumPy, matplotlib and seaborn. Obtain the dataset and update the notebook's data path as needed. This survey-based educational analysis should not be interpreted as causal evidence or production model validation.
 
 ---
-[Academic and research portfolio](https://github.com/thayajneh)
+[UC Berkeley professional certificate portfolio](https://github.com/thayajneh/thayajneh/tree/main/portfolio/uc-berkeley-mlai) · [Academic and research profile](https://github.com/thayajneh)
